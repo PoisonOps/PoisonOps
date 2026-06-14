@@ -1,16 +1,10 @@
 <img src="https://raw.githubusercontent.com/PoisonOps/PoisonOps/main/assets/header.svg" width="100%" alt="Sahil Solankey"/>
 
-<br/>
-
 <p align="center">
   <a href="https://sahilsolankey.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=900&color=E8820C&center=true&vCenter=true&width=680&lines=I+build+the+product+you've+planned+in+Notion.;In+7+days.+Not+7+weeks.;From+idea+%E2%86%92+deployed+product%2C+solo.;5+products+shipped.+All+live.;Full-Stack+%2B+AI+%2B+Design.+One+person." alt="Typing SVG" />
   </a>
 </p>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,50:0C0A16,100:050810&height=60&section=header&reversal=false" width="100%"/>
 
 ---
 
