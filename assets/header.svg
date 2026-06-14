@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <defs>
+
+    <!-- Backgrounds -->
+    <linearGradient id="bgMain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050810"/>
+      <stop offset="100%" stop-color="#0C0A16"/>
+    </linearGradient>
+    <radialGradient id="glowOrange" cx="22%" cy="58%" r="50%">
+      <stop offset="0%" stop-color="#E8820C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E8820C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="82%" cy="18%" r="38%">
+      <stop offset="0%" stop-color="#2E5BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2E5BFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Scan line sweep gradient -->
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="white" stop-opacity="0"/>
+      <stop offset="45%"  stop-color="white" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="white" stop-opacity="0.055"/>
+      <stop offset="55%"  stop-color="white" stop-opacity="0"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Glow filter for name text -->
+    <filter id="nameGlowFilter" x="-5%" y="-40%" width="110%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="1 0.4 0 0 0.1
+                0.4 0.2 0 0 0
+                0   0   0 0 0
+                0   0   0 0.6 0" result="colored"/>
+      <feMerge>
+        <feMergeNode in="colored"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      @keyframes scanMove {
+        0%   { transform: translateX(-900px); }
+        100% { transform: translateX(1800px); }
+      }
+      @keyframes liveBlink {
+        0%, 100% { opacity: 0.35; }
+        50%       { opacity: 1; }
+      }
+      @keyframes liveRingPulse {
+        0%   { r: 5;  opacity: 0.9; }
+        100% { r: 16; opacity: 0; }
+      }
+      @keyframes slideUp {
+        from { opacity: 0; transform: translateY(12px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes nameGlow {
+        0%, 100% { filter: url(#nameGlowFilter) drop-shadow(0 0 0px rgba(232,130,12,0)); }
+        50%       { filter: url(#nameGlowFilter) drop-shadow(0 0 8px rgba(232,130,12,0.5)); }
+      }
+      @keyframes statCount {
+        from { opacity: 0; transform: scale(0.7) translateY(6px); }
+        to   { opacity: 1; transform: scale(1) translateY(0); }
+      }
+      @keyframes accentBar {
+        from { height: 0; }
+        to   { height: 240px; }
+      }
+      @keyframes lineGrow {
+        from { width: 0; opacity: 0; }
+        to   { width: 780px; opacity: 1; }
+      }
+
+      .scan          { animation: scanMove 7s linear infinite; }
+      .live-dot      { animation: liveBlink 1.8s ease-in-out infinite; }
+      .live-ring     { animation: liveRingPulse 1.8s ease-out infinite; }
+      .name          { animation: slideUp 0.6s ease-out 0.1s both, nameGlow 6s ease-in-out 0.7s infinite; }
+      .sub           { animation: slideUp 0.6s ease-out 0.25s both; }
+      .badge         { animation: slideUp 0.6s ease-out 0.0s both; }
+      .stat-num      { animation: statCount 0.5s cubic-bezier(0.34,1.56,0.64,1) 0.35s both; }
+      .stat-label    { animation: slideUp 0.5s ease-out 0.5s both; }
+      .footer-text   { animation: slideUp 0.5s ease-out 0.6s both; }
+      .h-line        { animation: lineGrow 0.8s ease-out 0.8s both; }
+    </style>
+  </defs>
+
+  <!-- ── Backgrounds ── -->
+  <rect width="900" height="240" fill="url(#bgMain)"/>
+  <rect width="900" height="240" fill="url(#glowOrange)"/>
+  <rect width="900" height="240" fill="url(#glowBlue)"/>
+
+  <!-- Subtle dot grid -->
+  <g opacity="0.055">
+    <rect x="0" y="0" width="900" height="240" fill="none"/>
+    <!-- Row 1 -->
+    <circle cx="40"  cy="30" r="1" fill="#E9E5DC"/><circle cx="100" cy="30" r="1" fill="#E9E5DC"/><circle cx="160" cy="30" r="1" fill="#E9E5DC"/>
+    <circle cx="220" cy="30" r="1" fill="#E9E5DC"/><circle cx="280" cy="30" r="1" fill="#E9E5DC"/><circle cx="340" cy="30" r="1" fill="#E9E5DC"/>
+    <circle cx="400" cy="30" r="1" fill="#E9E5DC"/><circle cx="460" cy="30" r="1" fill="#E9E5DC"/><circle cx="520" cy="30" r="1" fill="#E9E5DC"/>
+    <circle cx="580" cy="30" r="1" fill="#E9E5DC"/><circle cx="640" cy="30" r="1" fill="#E9E5DC"/><circle cx="700" cy="30" r="1" fill="#E9E5DC"/>
+    <circle cx="760" cy="30" r="1" fill="#E9E5DC"/><circle cx="820" cy="30" r="1" fill="#E9E5DC"/><circle cx="880" cy="30" r="1" fill="#E9E5DC"/>
+    <!-- Row 2 -->
+    <circle cx="40"  cy="90" r="1" fill="#E9E5DC"/><circle cx="100" cy="90" r="1" fill="#E9E5DC"/><circle cx="160" cy="90" r="1" fill="#E9E5DC"/>
+    <circle cx="220" cy="90" r="1" fill="#E9E5DC"/><circle cx="280" cy="90" r="1" fill="#E9E5DC"/><circle cx="340" cy="90" r="1" fill="#E9E5DC"/>
+    <circle cx="400" cy="90" r="1" fill="#E9E5DC"/><circle cx="460" cy="90" r="1" fill="#E9E5DC"/><circle cx="520" cy="90" r="1" fill="#E9E5DC"/>
+    <circle cx="580" cy="90" r="1" fill="#E9E5DC"/><circle cx="640" cy="90" r="1" fill="#E9E5DC"/><circle cx="700" cy="90" r="1" fill="#E9E5DC"/>
+    <circle cx="760" cy="90" r="1" fill="#E9E5DC"/><circle cx="820" cy="90" r="1" fill="#E9E5DC"/><circle cx="880" cy="90" r="1" fill="#E9E5DC"/>
+    <!-- Row 3 -->
+    <circle cx="40"  cy="150" r="1" fill="#E9E5DC"/><circle cx="100" cy="150" r="1" fill="#E9E5DC"/><circle cx="160" cy="150" r="1" fill="#E9E5DC"/>
+    <circle cx="220" cy="150" r="1" fill="#E9E5DC"/><circle cx="280" cy="150" r="1" fill="#E9E5DC"/><circle cx="340" cy="150" r="1" fill="#E9E5DC"/>
+    <circle cx="400" cy="150" r="1" fill="#E9E5DC"/><circle cx="460" cy="150" r="1" fill="#E9E5DC"/><circle cx="520" cy="150" r="1" fill="#E9E5DC"/>
+    <circle cx="580" cy="150" r="1" fill="#E9E5DC"/><circle cx="640" cy="150" r="1" fill="#E9E5DC"/><circle cx="700" cy="150" r="1" fill="#E9E5DC"/>
+    <circle cx="760" cy="150" r="1" fill="#E9E5DC"/><circle cx="820" cy="150" r="1" fill="#E9E5DC"/><circle cx="880" cy="150" r="1" fill="#E9E5DC"/>
+    <!-- Row 4 -->
+    <circle cx="40"  cy="210" r="1" fill="#E9E5DC"/><circle cx="100" cy="210" r="1" fill="#E9E5DC"/><circle cx="160" cy="210" r="1" fill="#E9E5DC"/>
+    <circle cx="220" cy="210" r="1" fill="#E9E5DC"/><circle cx="280" cy="210" r="1" fill="#E9E5DC"/><circle cx="340" cy="210" r="1" fill="#E9E5DC"/>
+    <circle cx="400" cy="210" r="1" fill="#E9E5DC"/><circle cx="460" cy="210" r="1" fill="#E9E5DC"/><circle cx="520" cy="210" r="1" fill="#E9E5DC"/>
+    <circle cx="580" cy="210" r="1" fill="#E9E5DC"/><circle cx="640" cy="210" r="1" fill="#E9E5DC"/><circle cx="700" cy="210" r="1" fill="#E9E5DC"/>
+    <circle cx="760" cy="210" r="1" fill="#E9E5DC"/><circle cx="820" cy="210" r="1" fill="#E9E5DC"/><circle cx="880" cy="210" r="1" fill="#E9E5DC"/>
+  </g>
+
+  <!-- ── Scan line ── -->
+  <rect class="scan" x="-900" y="0" width="900" height="240" fill="url(#scanGrad)"/>
+
+  <!-- ── Left accent bar ── -->
+  <rect x="0" y="0" width="4" height="240" fill="#E8820C" opacity="0.75"/>
+
+  <!-- ── Top + bottom hairlines ── -->
+  <rect x="0" y="0" width="900" height="1" fill="#1A1E2A"/>
+  <rect x="0" y="239" width="900" height="1" fill="#1A1E2A"/>
+
+  <!-- ── Vertical divider (right stats panel) ── -->
+  <line x1="810" y1="50" x2="810" y2="190" stroke="#1A1E2A" stroke-width="1"/>
+
+  <!-- ── LIVE badge ── -->
+  <circle class="live-ring" cx="52" cy="54" r="5" fill="none" stroke="#4ADE80" stroke-width="1.2" opacity="0"/>
+  <circle class="live-dot"  cx="52" cy="54" r="4" fill="#4ADE80"/>
+  <text class="badge" x="66" y="59" font-family="Courier New, Courier, monospace" font-size="10.5"
+        fill="#4ADE80" letter-spacing="0.2em" opacity="0.9">AVAILABLE · OPEN TO PROJECTS</text>
+
+  <!-- ── Main name ── -->
+  <text class="name" x="38" y="140"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="60" font-weight="700"
+        fill="#E9E5DC" letter-spacing="-2">SAHIL SOLANKEY</text>
+
+  <!-- ── Subtitle ── -->
+  <text class="sub" x="40" y="169"
+        font-family="Courier New, Courier, monospace"
+        font-size="12" fill="#8A8FA3" letter-spacing="0.12em">
+    FULL-STACK DEVELOPER  ·  AI ENGINEER  ·  SOLO FOUNDER
+  </text>
+
+  <!-- ── Right stats panel ── -->
+  <text class="stat-num" x="855" y="118"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="48" font-weight="700"
+        fill="#E8820C" text-anchor="middle">5</text>
+  <text class="stat-label" x="855" y="138"
+        font-family="Courier New, Courier, monospace"
+        font-size="9" fill="#8A8FA3" text-anchor="middle" letter-spacing="0.15em">PRODUCTS</text>
+  <text class="stat-label" x="855" y="152"
+        font-family="Courier New, Courier, monospace"
+        font-size="9" fill="#8A8FA3" text-anchor="middle" letter-spacing="0.15em">SHIPPED</text>
+
+  <!-- ── Footer hairline + text ── -->
+  <rect class="h-line" x="38" y="196" width="780" height="0.8" fill="#1A1E2A"/>
+  <text class="footer-text" x="40" y="218"
+        font-family="Courier New, Courier, monospace"
+        font-size="9.5" fill="#8A8FA3" opacity="0.5" letter-spacing="0.08em">
+    sahilsolankey.vercel.app  ·  7-DAY DELIVERY  ·  FROM ₹15,000
+  </text>
+</svg>
