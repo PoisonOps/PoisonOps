@@ -36,11 +36,6 @@
 <td><b>Stack</b></td>
 </tr>
 <tr>
-<td><a href="https://github.com/PoisonOps/catalyst-app"><b>CATalyst ⚡</b></a></td>
-<td>Mistake-fixing SaaS for CAT aspirants. Revenue-generating. <a href="https://catalyst-app-six.vercel.app">↗</a></td>
-<td><code>Vanilla JS</code> <code>Supabase</code> <code>PWA</code></td>
-</tr>
-<tr>
 <td><a href="https://github.com/PoisonOps/pageautopsy"><b>PageAutopsy ☠</b></a></td>
 <td>Brutal AI audit of any landing page. Free. 20 seconds. <a href="https://pageautopsy.vercel.app">↗</a></td>
 <td><code>Gemini 2.0</code> <code>Groq</code> <code>Vercel Fns</code></td>
