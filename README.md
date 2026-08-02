@@ -121,9 +121,7 @@
     <img src="https://img.shields.io/badge/View%20Portfolio-E8820C?style=for-the-badge&logoColor=white" height="36"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/sahil-solankey-3aa7b2188">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="36"/>
-  </a>
+
 </p>
 
 <p align="center">
